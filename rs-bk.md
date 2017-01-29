@@ -1,6 +1,6 @@
 # cfg
 ```rust
-let cfg = Cfg::new()
+let mut cfg = Cfg::new()
 ```
 open or create config on `~/vk.conf`
 
